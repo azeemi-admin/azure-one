@@ -1,0 +1,43 @@
+# ===============================
+# Flutter
+# ===============================
+**/.dart_tool/
+**/build/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+
+# Generated
+**/generated_plugin_registrant.dart
+
+# Android
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+
+# iOS/macOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/macos/Pods/
+
+# Windows/Linux
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python (Future Backend)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs
+*.log
